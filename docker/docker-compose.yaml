@@ -1,0 +1,10 @@
+version: '3.4'
+
+services:
+  server:
+    image: weather_app_task:latest
+    environment:
+      - PYTHONPATH=/app/
+    container_name: server
+    command: uvicorn main:app
+    network_mode: host
